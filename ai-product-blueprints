@@ -1,0 +1,3 @@
+•	rag-for-regulated-data.md – explain the architecture at a conceptual level.
+•	prompting-playbook.md – how you think about prompts, evals, guardrails.
+•	compliance-considerations.md – data residency, PHI/PII, logging, etc.
